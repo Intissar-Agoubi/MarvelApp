@@ -4,10 +4,6 @@ Aplicación Android desarrollada en **Kotlin** que muestra un listado de superh�
 
 Proyecto del módulo **Programación de Servicios y Procesos (PSP)** de 2º de DAM (IES Alonso de Madrigal, Ávila).
 
-## Captura
-
-<img src="docs/screenshot.png" width="300">
-
 ## Funcionalidades
 
 - Listado de superhéroes con **RecyclerView**: imagen, nombre y slug.
