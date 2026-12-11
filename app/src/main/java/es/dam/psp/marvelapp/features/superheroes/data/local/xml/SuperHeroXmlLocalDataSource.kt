@@ -40,7 +40,6 @@ class SuperHeroXmlLocalDataSource(private val context: Context, private val seri
     // recuperar superHero a traves su id
     fun findById(id : String) : SuperHero?{
      return findAll().find { it.id == id  }
-
     }
     fun deleteAll(){
         sharedPref.edit { remove(keySuperHero) }

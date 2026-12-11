@@ -1,17 +1,29 @@
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- Un solo superhéroe: se mete el XML del item dentro de este layout -->
-    <include layout="@layout/view_superhero_item" />
 
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/view_superhero_item" />
+
+    <!-- Un solo superhéroe: se mete el XML del item dentro de este layout
+    <include layout="@layout/view_superhero_item" />
+-->
     <!-- Loading -->
 
-    <!-- Vista de Error -->
+    <!-- Vista de Error-->
     <include
         android:id="@+id/layout_error"
         android:visibility="gone"
         layout="@layout/view_error" />
+
+    <include layout="@layout/view_loading"/>
 
 </FrameLayout>

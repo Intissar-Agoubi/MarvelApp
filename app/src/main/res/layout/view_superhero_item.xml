@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_margin="@dimen/spacing_vertical"
-    android:id="@+id/superhero_layout">
+    android:id="@+id/superhero_layout_item">
 
     <ImageView
         android:id="@+id/superhero_image"
